@@ -1,0 +1,8 @@
+target/
+src/main/history/
+.classpath
+.project
+.settings/
+.idea/
+*.iml
+CHECKLIST.md
